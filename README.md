@@ -1,5 +1,5 @@
 
-<h1 align="center"></h1>
+<h1 align="center">₊⊹</h1>
 
 <p align="center">
 <img src="https://i.postimg.cc/B6zxng4g/tumblr-a038a072fc4bc8d2c740d65111818884-bfad73fb-2048.png"> 
@@ -23,8 +23,9 @@
 
 <p align="center">𝑖𝑓 𝑢 ℎ𝑎𝑣𝑒 𝑎𝑛𝑦 𝑐𝑜𝑚𝑚𝑜𝑛 𝑡ℎ𝑖𝑛𝑔 𝑤𝑖𝑡ℎ 𝑚𝑒 𝑏𝑒 𝑓𝑟𝑒𝑒 𝑡𝑜 𝑖𝑛𝑡 („• ֊ •„)੭
 
+
 <p align="center">
-<img src="https://i.postimg.cc/NfDmRcnT/relo.gif"> 
+<img src="https://i.postimg.cc/9QSRTfsL/tumblr-ee2bcc03d5b935f252479a715af6594f-4dd05fe5-2048.png"> 
 
 
-<h1 align="center"> . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</h1>
+<h1 align="center">₊⊹</h1>
