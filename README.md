@@ -1,8 +1,8 @@
 
-<h1 align="center">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</h1>
+<h1 align="center"></h1>
 
 <p align="center">
-<img src="https://i.postimg.cc/YCg59d0S/174b94b6424eb6ea470d484730e2792f.jpg"> 
+<img src="https://i.postimg.cc/B6zxng4g/tumblr-a038a072fc4bc8d2c740d65111818884-bfad73fb-2048.png"> 
 
 <p align="center">"𝑇ℎ𝑒 𝑢𝑛𝑖𝑣𝑒𝑟𝑠𝑒 ℎ𝑎𝑠 𝑎 𝑏𝑒𝑔𝑖𝑛𝑛𝑖𝑛𝑔, 𝑏𝑢𝑡 𝑛𝑜 𝑒𝑛𝑑. — 𝐼𝑛𝑓𝑖𝑛𝑖𝑡𝑒.
   
